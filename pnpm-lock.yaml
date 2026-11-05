@@ -28,8 +28,8 @@ importers:
         specifier: ^20.14.11
         version: 20.14.11
       alias-imports:
-        specifier: ^1.1.0
-        version: 1.1.0
+        specifier: ^1.1.2
+        version: 1.1.2
       clean-pkg-json:
         specifier: ^1.2.0
         version: 1.2.0
@@ -830,8 +830,8 @@ packages:
   ajv@6.12.6:
     resolution: {integrity: sha512-j3fVLgvTo527anyYyJOGTYJbG+vnnQYvE0m5mmkc1TK+nxAppkCLMIL0aZ4dblVCNoGShhm+kzE4ZUykBoMg4g==}
 
-  alias-imports@1.1.0:
-    resolution: {integrity: sha512-J+TUzPOIJW5id6kBG3ErsU1TtmqJbOzA18iydeoUKPmfDCsWqk/04c5T0AD5t/BUNi7aXFJBRnwfWW2RQ2tdLQ==}
+  alias-imports@1.1.2:
+    resolution: {integrity: sha512-DDEnt40neS16iTZ5qTnGGU2bGWPlZ3PurtNMMVVSJiG5e6C2kffH+FnP2h4DemoObD/+XTcJsC4LGFLsxDIPNQ==}
 
   ansi-escapes@4.3.2:
     resolution: {integrity: sha512-gKXj5ALrKWQLsYG9jlTRmR/xKluxHV+Z9QEwNIgCfM1/uwPMCuzVVnh5mwTd+OuBZcwSIMbqssNWRm1lE51QaQ==}
@@ -1560,6 +1560,9 @@ packages:
 
   get-conditions@1.0.0:
     resolution: {integrity: sha512-9wKpu0AjWat7OKzvChkghCCkLmYwc3lUbRP5xDSNI4+SrK4599OXcmJamgpU3pNBUOuaKjSg1NE/6ukFSC8kSA==}
+
+  get-conditions@1.0.1:
+    resolution: {integrity: sha512-Q7E89EOIkL0lr8xkm/vwmJhTejpX6dO7lRcq/x5WP/W1IY2MDuP7hxUDigLehRm8g8UMm3MX77q5h+rYNvZARw==}
 
   get-intrinsic@1.2.7:
     resolution: {integrity: sha512-VW6Pxhsrk0KAOqs3WEd0klDiF/+V7gQOpAvY1jVU/LHmaD/kQO4523aiJuikX/QAKYiW6x8Jh+RJej1almdtCA==}
@@ -3413,7 +3416,9 @@ snapshots:
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
 
-  alias-imports@1.1.0: {}
+  alias-imports@1.1.2:
+    dependencies:
+      get-conditions: 1.0.1
 
   ansi-escapes@4.3.2:
     dependencies:
@@ -4456,6 +4461,8 @@ snapshots:
     dependencies:
       shell-quote: 1.8.2
       type-flag: 3.0.0
+
+  get-conditions@1.0.1: {}
 
   get-intrinsic@1.2.7:
     dependencies:
